@@ -1,1 +1,0 @@
-This repo contains information to help ESO users improve their WEMSIS scores.
